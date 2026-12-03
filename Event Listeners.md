@@ -5,9 +5,7 @@ Met een event listener voer je code uit wanneer er een bepaalde gebeurtenis plaa
 ## Enkelvoudige klik
 
 ```js
-const button = document.querySelector("button");
-
-button.addEventListener("click", () => {
+document.querySelector("button").addEventListener("click", () => {
   console.log("Button clicked");
 });
 ```
@@ -15,9 +13,13 @@ button.addEventListener("click", () => {
 ## Dubbele klik
 
 ```js
-const button = document.querySelector("button");
-
-button.addEventListener("dblclick", () => {
-  console.log("Button double clicked");
+document.querySelector("button").addEventListener("dblclick", () => {
+  console.log("Double clicked");
 });
+```
+
+## Muis omlaag klik
+
+```js
+document.addEventListener("mousedown", () => console.log("Mouse down"));
 ```
