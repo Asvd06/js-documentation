@@ -10,3 +10,12 @@ const button = document.querySelector("button");
 button.addEventListener("click", () => {
   console.log("Button clicked");
 });
+
+## Dubbele klik
+
+```js
+const button = document.querySelector("button");
+
+button.addEventListener("dblclick", () => {
+  console.log("Button double clicked");
+});
