@@ -1,11 +1,19 @@
-// Knop klikken evenement luisteraar: noteert elke klik in de console, zo kan je zien hoe vaak er geklikt wordt
-document.querySelector("button")
-.addEventListener("click", () => {
-console.log("Button clicked")
+# Event listeners
+
+Met een event listener voer je code uit wanneer er een bepaalde gebeurtenis plaatsvindt, bijvoorbeeld een klik.
+
+## Enkelvoudige klik
+
+```js
+const button = document.querySelector("button");
+
+button.addEventListener("click", () => {
+  console.log("Button clicked");
 });
 
-// Knop dubbel klikken
-document.queryselector("button")
-.addEventListener("dbclick", () => {
-    console.log("Double clicked");
+Dubbele klik
+const button = document.querySelector("button");
+
+button.addEventListener("dblclick", () => {
+  console.log("Button double clicked");
 });
