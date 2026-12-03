@@ -10,6 +10,7 @@ const button = document.querySelector("button");
 button.addEventListener("click", () => {
   console.log("Button clicked");
 });
+```
 
 ## Dubbele klik
 
@@ -19,3 +20,4 @@ const button = document.querySelector("button");
 button.addEventListener("dblclick", () => {
   console.log("Button double clicked");
 });
+```
